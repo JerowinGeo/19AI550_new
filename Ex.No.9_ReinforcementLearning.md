@@ -1,6 +1,5 @@
 # Ex.No: 9  Implementation of Simple Reinforcement Learning 
-### DATE:  20/03/2026                                                                         
-### REGISTER NUMBER : 212224230217
+### REGISTER NUMBER : 21223100016
 ### AIM: 
 To write a program to implement  Reinforcement learning  in Unity 
 ### Algorithm:
