@@ -1,6 +1,6 @@
 # Ex.No: 10  Implementation of 3D Game with AI Pathfinding
 ### DATE: 08/12/2026                                                                       
-### REGISTER NUMBER : 212224240127
+### REGISTER NUMBER : 212223100016
 ### AIM: 
 To develop a 3D obstacle-chase game using the Unity game engine and implement autonomous enemy movement using Unity's NavMesh AI technology.
 ### Algorithm:
